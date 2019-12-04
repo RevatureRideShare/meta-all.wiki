@@ -1,0 +1,2 @@
+The Revature RideShare is a web application to help connect Revature associates to potential carpool groups. Associates can register on the system as either a rider or a driver and post their personal contact information. Once registration is completed, then the associates can view a list of other associates that are in their same location. They could then contact their fellow associates to begin sharing rides.
+
