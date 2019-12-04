@@ -1,1 +1,1 @@
-This is an architecture placeholder.
+This project was divided into several sections: 
