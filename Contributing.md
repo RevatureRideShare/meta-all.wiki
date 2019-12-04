@@ -1,1 +1,1 @@
-Contribution placeholder.
+* [**Git Practices**](https://github.com/RevatureRideShare/meta-all/wiki/Git-Practices)
