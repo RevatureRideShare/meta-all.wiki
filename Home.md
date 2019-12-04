@@ -2,3 +2,5 @@ The Revature RideShare is a web application to help connect Revature associates 
 
 For more information on getting started: 
 * [**Onboarding**](https://github.com/RevatureRideShare/meta-all/wiki/Onboarding)
+* [**Contributing**](https://github.com/RevatureRideShare/meta-all/wiki/Contributing)
+* [**Architecture**](https://github.com/RevatureRideShare/meta-all/wiki/Architecture)
