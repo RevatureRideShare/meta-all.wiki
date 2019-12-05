@@ -4,3 +4,4 @@ For more information on getting started:
 * [**Onboarding**](https://github.com/RevatureRideShare/meta-all/wiki/Onboarding)
 * [**Contributing**](https://github.com/RevatureRideShare/meta-all/wiki/Contributing)
 * [**Architecture**](https://github.com/RevatureRideShare/meta-all/wiki/Architecture)
+* [**UI**](https://github.com/RevatureRideShare/meta-ui/wiki)
