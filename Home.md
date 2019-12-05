@@ -5,3 +5,5 @@ For more information on getting started:
 * [**Contributing**](https://github.com/RevatureRideShare/meta-all/wiki/Contributing)
 * [**Architecture**](https://github.com/RevatureRideShare/meta-all/wiki/Architecture)
 * [**UI**](https://github.com/RevatureRideShare/meta-ui/wiki)
+* [**Backend**](https://github.com/RevatureRideShare/meta-backend/wiki)
+* [**Infrastructure**](https://github.com/RevatureRideShare/meta-infrastructure/wiki)
