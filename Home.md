@@ -7,3 +7,4 @@ For more information on getting started:
 * [**UI**](https://github.com/RevatureRideShare/meta-ui/wiki)
 * [**Backend**](https://github.com/RevatureRideShare/meta-backend/wiki)
 * [**Infrastructure**](https://github.com/RevatureRideShare/meta-infrastrucure/wiki)
+* [**DevOps**](https://github.com/RevatureRideShare/meta-all/wiki/DevOps)
