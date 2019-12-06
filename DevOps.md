@@ -10,4 +10,9 @@ A multi-branch pipeline was used in order to configure the job configuration by 
 You need to add a Jenkinsfile to root directory, so that the EC2's Jenkins will find know to integrate it into the pipeline when it scans the repository. In addition, their have to some properties set up either in the pom.xml or a sonar-project.properties file to specify configuration for Sonar. 
 * [Add a New Java](https://docs.google.com/document/d/1M-aeyLsPT-gQrwi2CH0_pv9ZyceyHW_Aqursxf2Lpqo/edit) 
 
+# So I've uploaded a different Angular Project onto the repo, how do I integrate it into the Pipeline?
+You need to add a Jenkinsfile to root directory, so that the EC2's Jenkins will find know to integrate it into the pipeline when it scans the repository. In addition, you need to modify the Protractor configuration file (protractor.conf.js), the Karma configuration file (Karma.conf.js), and the package json file (package.json). Moreover, you need to add a Sonar-project.properties file to specify configuration for Sonar.
+* [Add a New Angular](https://docs.google.com/document/d/1z_SQjkg7zyGcMFijwnKiJpIiVnc1Yp7mAp7oXHCLCYo/edit#)
+
+
 
