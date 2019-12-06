@@ -1,5 +1,5 @@
 # What Is This?
-The CI/CD pipeline that has been setup during the first iteration consists of building, testing and analyzing the results through Sonar. Results will be communicated through a slack channel. The build artifacts on the front-end will be hosted on an S3 bucket, and the Java code will be deployed from 'master' branch only. This pipeline is coded with declarative pipeline syntax, it is highly recommended you get some background on its structure.
+The CI/CD pipeline consists of building, testing and analyzing the results through Sonar. Results will be communicated through a slack channel. The build artifacts on the front-end will be hosted on an S3 bucket, and the Java code will be deployed from 'master' branch only. This pipeline is coded with declarative pipeline syntax, it is highly recommended you get some background on its structure.
 * [Using a Jenkinsfile](https://jenkins.io/doc/book/pipeline/jenkinsfile/)
 
 # What type of Jenkins pipeline was used?
